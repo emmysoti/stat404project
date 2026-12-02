@@ -21,7 +21,7 @@ A split-plot ANOVA was conducted on log-transformed noise-free RMSE to account f
 - On quadratic data, OLS produced approximately 7–17 times greater geometric mean error than the nonlinear alternatives.
 - No statistically significant differences were detected between kNN and Random Forest within the tested scenarios.
 - Significant interaction effects demonstrated that relative model performance depends on the underlying data-generating process.
-
+![Model performance across experimental conditions](results/figures/model_performance.png)
 ## Repository Structure
 
 - `src/data_generation/` : Synthetic data generation and seed management.
